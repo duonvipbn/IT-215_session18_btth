@@ -1,0 +1,12 @@
+PHẦN 1: XÁC ĐỊNH QUAN HỆ
+Bảng loại quan hệ:
+Hai đối tượng
+Loại quan hệ
+Department – Student
+1-N (Một - Nhiều)
+Student – Course
+N-N (Nhiều - Nhiều)
+
+Trả lời câu hỏi:
+Khóa ngoại liên kết Sinh viên với Phòng ban (department_id) được đặt ở bảng phía "Nhiều" là bảng Student.
+Quan hệ giữa Sinh viên và Khóa học là quan hệ Nhiều - Nhiều nên cần danh sách/bảng trung gian là Enrollment (enrollments).
